@@ -6,24 +6,22 @@
 </p>
 
 <p align="center">
-  🇬🇧 <a href="./README.md">English</a> · 🇹🇷 <strong>Türkçe</strong>
+  <a href="./README.md">English</a> · <strong>Türkçe</strong>
 </p>
 
-# Engramkeep
+<h1 align="center">Engramkeep</h1>
 
-[![CI](https://github.com/strangerforge/engramkeep/actions/workflows/ci.yml/badge.svg)](https://github.com/strangerforge/engramkeep/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/engramkeep)](https://pypi.org/project/engramkeep/)
-[![Benchmark: 95.6% top-1](https://img.shields.io/badge/Benchmark-95.6%25%20top--1-blue.svg)](docs/BENCHMARK.md)
-[![Lisans: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Bağımlılık: 0](https://img.shields.io/badge/Dependencies-0%20(stdlib)-brightgreen.svg)](pyproject.toml)
-[![MCP: 2024-11-05..2025-11-25](https://img.shields.io/badge/MCP-2024--11--05..2025--11--25-purple.svg)](#mcp)
+<p align="center">
+  <strong>Yapay zeka kod ajanları için yerel-öncelikli, Markdown tabanlı kalıcı hafıza.</strong>
+</p>
 
-**Yapay zeka kod ajanları için yerel-öncelikli, Markdown tabanlı kalıcı hafıza.**
+<p align="center">
+  <a href="https://github.com/strangerforge/engramkeep/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/engramkeep/actions/workflows/ci.yml/badge.svg" alt="CI"></a>&nbsp;<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/pypi/v/engramkeep" alt="PyPI"></a>&nbsp;<a href="docs/BENCHMARK.md"><img src="https://img.shields.io/badge/Benchmark-95.6%25%20top--1-blue.svg" alt="Benchmark: 95.6% top-1"></a>&nbsp;<a href="pyproject.toml"><img src="https://img.shields.io/badge/Dependencies-0%20(stdlib)-brightgreen.svg" alt="Bağımlılık: 0"></a>&nbsp;<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="Lisans: MIT"></a>
+</p>
 
 Engramkeep; Codex, Claude Code, OpenCode, Cursor, Windsurf, Gemini CLI,
 Antigravity veya `AGENTS.md` okuyabilen her ajanın aynı proje hafızasını
-kullanmasını sağlar. Yalnızca Python standart kütüphanesiyle çalışır.
+kullanmasını sağlar. Yalnızca Python standart kütüphanesiyle çalışır (Python 3.10+, MCP `2024-11-05..2025-11-25`).
 
 > **Durum: 1.2.4 kararlı.** Yerel-öncelikli Markdown deposu, bütçe sınırlı
 > `context` paketleyici (`engramkeep context` ve MCP `engramkeep_context`),

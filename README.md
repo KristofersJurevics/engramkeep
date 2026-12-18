@@ -6,25 +6,23 @@
 </p>
 
 <p align="center">
-  🇬🇧 <strong>English</strong> · 🇹🇷 <a href="./README.tr.md">Türkçe</a>
+  <strong>English</strong> · <a href="./README.tr.md">Türkçe</a>
 </p>
 
-# Engramkeep
+<h1 align="center">Engramkeep</h1>
 
-[![CI](https://github.com/strangerforge/engramkeep/actions/workflows/ci.yml/badge.svg)](https://github.com/strangerforge/engramkeep/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/engramkeep)](https://pypi.org/project/engramkeep/)
-[![Benchmark: 95.6% top-1](https://img.shields.io/badge/Benchmark-95.6%25%20top--1-blue.svg)](docs/BENCHMARK.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Dependencies: 0](https://img.shields.io/badge/Dependencies-0%20(stdlib)-brightgreen.svg)](pyproject.toml)
-[![MCP: 2024-11-05..2025-11-25](https://img.shields.io/badge/MCP-2024--11--05..2025--11--25-purple.svg)](#mcp)
+<p align="center">
+  <strong>Local-first, Markdown-native memory for AI coding agents.</strong>
+</p>
 
-**Local-first, Markdown-native memory for AI coding agents.**
+<p align="center">
+  <a href="https://github.com/strangerforge/engramkeep/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/engramkeep/actions/workflows/ci.yml/badge.svg" alt="CI"></a>&nbsp;<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/pypi/v/engramkeep" alt="PyPI"></a>&nbsp;<a href="docs/BENCHMARK.md"><img src="https://img.shields.io/badge/Benchmark-95.6%25%20top--1-blue.svg" alt="Benchmark: 95.6% top-1"></a>&nbsp;<a href="pyproject.toml"><img src="https://img.shields.io/badge/Dependencies-0%20(stdlib)-brightgreen.svg" alt="Dependencies: 0"></a>&nbsp;<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+</p>
 
 Engramkeep gives every agent you use — Codex, Claude Code, OpenCode, Cursor,
 Windsurf, Gemini CLI, Antigravity, or anything that can read `AGENTS.md` — the
 same persistent, human-readable project memory. It runs on the Python standard
-library alone.
+library alone (Python 3.10+, MCP `2024-11-05..2025-11-25`).
 
 > **Status: 1.2.4 stable.** Local-first Markdown store, budget-bounded
 > `context` packer (`engramkeep context` & MCP `engramkeep_context`), layered
